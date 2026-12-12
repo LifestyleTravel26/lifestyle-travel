@@ -19,7 +19,7 @@ const translations = {
     stat3_value: 'Alto',
     included_title: 'Lo que incluye el Blueprint',
     included: [
-      'Study Permit + 24h/semana de trabajo + tiempo completo en los descansos oficiales',
+      'Study Permit con trabajo de 24h/semana (solo en programas de título, diploma o certificado de 6+ meses) + tiempo completo en los descansos oficiales',
       'PGWP post-graduación: hasta 3 años de trabajo abierto para conseguir PR',
       'SIN (Social Insurance Number) — gratis, mismo día en Service Canada',
       'Colleges públicos desde $8,500 CAD/año — más baratos que universidades privadas',
@@ -28,7 +28,7 @@ const translations = {
     sec_autoridad_title: 'Encabezado de Autoridad',
     autoridad_intro: 'Canadá es el destino más exigente del blueprint pero también el que ofrece el camino más claro a la Residencia Permanente. Study Permit + PGWP + Express Entry = PR en 3-5 años. Si buscas construir futuro a largo plazo, Canadá es la apuesta más sólida.',
     autoridad_p1_label: 'Study Permit:',
-    autoridad_p1_text: 'te permite estudiar en instituciones autorizadas (DLI) y trabajar',
+    autoridad_p1_text: 'te permite estudiar en instituciones autorizadas (DLI). Si tu programa es de título, diploma o certificado de 6 meses o más, puedes trabajar',
     autoridad_p1_b: 'hasta 24 horas/semana',
     autoridad_p1_mid: 'durante clases y',
     autoridad_p1_b2: 'tiempo completo',
@@ -49,6 +49,7 @@ const translations = {
     solvencia3_label: '📍 Mejor estrategia:',
     solvencia3_val: 'Colleges públicos en ciudades secundarias (más baratos + menos competencia)',
     estrategia_hack: 'Elige colleges públicos en ciudades secundarias como Newfoundland, Manitoba o British Columbia interior. Cuestan 30-40% menos que Toronto o Vancouver, hay menos competencia por trabajo y la calidad educativa es equivalente para el PGWP.',
+    aviso_corto: '⚠️ Importante: una escuela de inglés (ESL) NO te da permiso de trabajo en Canadá. Solo puedes trabajar si tu programa es post-secundario de tiempo completo, de 6 meses o más, y da título, diploma o certificado. Si necesitas trabajar desde el primer día, mira la ruta Working Holiday (IEC).',
     aviso_2026: '⚠️ Antes de pagar (2026): (1) Para trabajar fuera del campus necesitas un programa post-secundario de tiempo completo, de al menos 6 meses, que dé título, diploma o certificado en una institución autorizada (DLI). Los cursos de inglés o francés (ESL/FSL) y los programas preparatorios o pathway NO te dan permiso de trabajo: si empiezas con una escuela de inglés, no podrás trabajar durante ese curso. (2) El tope es de 24 horas/semana durante clases; en los descansos oficiales de tu calendario puedes trabajar sin límite, hasta 180 días al año. (3) La mayoría de los permisos de estudio piden una carta de atestación provincial (PAL) y cada provincia tiene cupos anuales; los másters y doctorados en instituciones públicas están exentos desde enero de 2026. (4) Para el PGWP necesitas nivel de idioma (CLB) y, si tu programa no es universitario, que tu campo de estudio esté en la lista oficial de IRCC. Además, los colleges privados que operan bajo acuerdo de licencia con una institución pública ya no dan PGWP. Verifica todo en canada.ca antes de pagar.',
     aviso_wh: 'Si tu prioridad es trabajar desde el primer día, revisa nuestro blueprint Work & Holidays →',
     sec_pre_title: 'Pre-Foundations & Pathway Programs',
@@ -195,7 +196,7 @@ const translations = {
     stat3_value: 'Alto',
     included_title: 'O que inclui o Blueprint',
     included: [
-      'Study Permit + 24h/semana de trabalho + período integral nos descansos oficiais',
+      'Study Permit com trabalho de 24h/semana (só em programas com título, diploma ou certificado de 6+ meses) + período integral nos descansos oficiais',
       'PGWP pós-graduação: até 3 anos de trabalho aberto para conseguir PR',
       'SIN (Social Insurance Number) — gratuito, mesmo dia no Service Canada',
       'Colleges públicos a partir de $8.500 CAD/ano — mais baratos que universidades privadas',
@@ -204,7 +205,7 @@ const translations = {
     sec_autoridad_title: 'Cabeçalho de Autoridade',
     autoridad_intro: 'O Canadá é o destino mais exigente do blueprint mas também o que oferece o caminho mais claro para a Residência Permanente. Study Permit + PGWP + Express Entry = PR em 3-5 anos. Se você busca construir futuro a longo prazo, o Canadá é a aposta mais sólida.',
     autoridad_p1_label: 'Study Permit:',
-    autoridad_p1_text: 'permite estudar em instituições autorizadas (DLI) e trabalhar',
+    autoridad_p1_text: 'permite estudar em instituições autorizadas (DLI). Se o seu programa é de título, diploma ou certificado de 6 meses ou mais, você pode trabalhar',
     autoridad_p1_b: 'até 24 horas/semana',
     autoridad_p1_mid: 'durante as aulas e',
     autoridad_p1_b2: 'período integral',
@@ -225,6 +226,7 @@ const translations = {
     solvencia3_label: '📍 Melhor estratégia:',
     solvencia3_val: 'Colleges públicos em cidades secundárias (mais baratos + menos concorrência)',
     estrategia_hack: 'Escolha colleges públicos em cidades secundárias como Newfoundland, Manitoba ou interior da British Columbia. Custam 30-40% menos que Toronto ou Vancouver, há menos concorrência por trabalho e a qualidade educacional é equivalente para o PGWP.',
+    aviso_corto: '⚠️ Importante: uma escola de inglês (ESL) NÃO dá permissão de trabalho no Canadá. Você só pode trabalhar se o seu programa for pós-secundário em tempo integral, de 6 meses ou mais, e der título, diploma ou certificado. Se precisa trabalhar desde o primeiro dia, veja a rota Working Holiday (IEC).',
     aviso_2026: '⚠️ Antes de pagar (2026): (1) Para trabalhar fora do campus você precisa de um programa pós-secundário em tempo integral, de pelo menos 6 meses, que dê diploma ou certificado em uma instituição autorizada (DLI). Cursos de inglês ou francês (ESL/FSL) e programas preparatórios ou pathway NÃO dão permissão de trabalho: se você começar com uma escola de inglês, não poderá trabalhar durante esse curso. (2) O limite é de 24 horas/semana durante as aulas; nos descansos oficiais do seu calendário você pode trabalhar sem limite, até 180 dias por ano. (3) A maioria das autorizações de estudo exige uma carta de atestação provincial (PAL) e cada província tem cotas anuais; mestrados e doutorados em instituições públicas estão isentos desde janeiro de 2026. (4) Para o PGWP você precisa de nível de idioma (CLB) e, se seu programa não for universitário, que seu campo de estudo esteja na lista oficial do IRCC. Além disso, os colleges privados que operam sob acordo de licenciamento com uma instituição pública não dão mais PGWP. Verifique tudo em canada.ca antes de pagar.',
     aviso_wh: 'Se sua prioridade é trabalhar desde o primeiro dia, veja nosso blueprint Work & Holidays →',
     sec_pre_title: 'Pré-Fundações & Programas de Acesso',
@@ -371,7 +373,7 @@ const translations = {
     stat3_value: 'High',
     included_title: 'What the Blueprint Includes',
     included: [
-      'Study Permit + 24h/week of work + full time during official breaks',
+      'Study Permit with 24h/week of work (only in degree, diploma or certificate programs of 6+ months) + full time during official breaks',
       'Post-graduation PGWP: up to 3 years of open work to get PR',
       'SIN (Social Insurance Number) — free, same day at Service Canada',
       'Public colleges from $8,500 CAD/year — cheaper than private universities',
@@ -380,7 +382,7 @@ const translations = {
     sec_autoridad_title: 'Authority Header',
     autoridad_intro: 'Canada is the most demanding destination in the blueprint but also the one that offers the clearest path to Permanent Residency. Study Permit + PGWP + Express Entry = PR in 3-5 years. If you\'re looking to build a long-term future, Canada is the most solid bet.',
     autoridad_p1_label: 'Study Permit:',
-    autoridad_p1_text: 'allows you to study at authorized institutions (DLI) and work',
+    autoridad_p1_text: 'allows you to study at authorized institutions (DLI). If your program is a degree, diploma or certificate of 6 months or more, you can work',
     autoridad_p1_b: 'up to 24 hours/week',
     autoridad_p1_mid: 'during classes and',
     autoridad_p1_b2: 'full time',
@@ -401,6 +403,7 @@ const translations = {
     solvencia3_label: '📍 Best strategy:',
     solvencia3_val: 'Public colleges in secondary cities (cheaper + less competition)',
     estrategia_hack: 'Choose public colleges in secondary cities like Newfoundland, Manitoba or interior British Columbia. They cost 30-40% less than Toronto or Vancouver, there\'s less job competition and the educational quality is equivalent for the PGWP.',
+    aviso_corto: '⚠️ Important: an English school (ESL) does NOT give you a work permit in Canada. You can only work if your program is full-time post-secondary, 6 months or longer, and leads to a degree, diploma or certificate. If you need to work from day one, look at the Working Holiday (IEC) route.',
     aviso_2026: '⚠️ Before you pay (2026): (1) To work off campus you need a full-time post-secondary program of at least 6 months that leads to a degree, diploma or certificate at a designated institution (DLI). English or French language courses (ESL/FSL) and preparatory or pathway programs do NOT give you work authorization: if you start with an English school, you cannot work during that course. (2) The cap is 24 hours/week during classes; during official breaks in your calendar you can work without limit, up to 180 days per year. (3) Most study permits require a provincial attestation letter (PAL) and each province has annual quotas; master\'s and PhD students at public institutions are exempt since January 2026. (4) For the PGWP you need a language level (CLB) and, if your program is not a university degree, your field of study must be on IRCC\'s official list. Also, private colleges operating under a licensing agreement with a public institution no longer qualify for the PGWP. Verify everything on canada.ca before paying.',
     aviso_wh: 'If your priority is to work from day one, check our Work & Holidays blueprint →',
     sec_pre_title: 'Pre-Foundations & Pathway Programs',
@@ -650,6 +653,10 @@ export default function Canada() {
           <p style={{ fontSize: '14px', lineHeight: '1.8', marginBottom: '10px', color: '#1a1a2e' }}>
             <strong>{t.autoridad_p1_label}</strong> {t.autoridad_p1_text} <strong>{t.autoridad_p1_b}</strong> {t.autoridad_p1_mid} <strong>{t.autoridad_p1_b2}</strong> {t.autoridad_p1_end}
           </p>
+          <div style={{ margin: '0 0 14px', backgroundColor: '#fef2f2', borderRadius: '8px', padding: '12px', border: '1px solid #fca5a5' }}>
+            <p style={{ fontSize: '13px', margin: 0, lineHeight: '1.6' }}>{t.aviso_corto}</p>
+            <p style={{ fontSize: '13px', margin: '8px 0 0', lineHeight: '1.6' }}><a href="/work-and-holidays" style={{ color: '#e8572a', fontWeight: 'bold', textDecoration: 'none' }}>{t.aviso_wh}</a></p>
+          </div>
           <p style={{ fontSize: '14px', lineHeight: '1.8', marginBottom: '10px', color: '#1a1a2e' }}>
             <strong>{t.autoridad_p2_label}</strong> {t.autoridad_p2}
           </p>
@@ -692,6 +699,10 @@ export default function Canada() {
         {/* ESTRATEGIA */}
         <Section id="estrategia" emoji="🏷️" title={t.sec_estrategia_title}>
           <Intro text={t.estrategia_intro} />
+          <div style={{ margin: '0 0 14px', backgroundColor: '#fef2f2', borderRadius: '8px', padding: '12px', border: '1px solid #fca5a5' }}>
+            <p style={{ fontSize: '13px', margin: 0, lineHeight: '1.6' }}>{t.aviso_corto}</p>
+            <p style={{ fontSize: '13px', margin: '8px 0 0', lineHeight: '1.6' }}><a href="/work-and-holidays" style={{ color: '#e8572a', fontWeight: 'bold', textDecoration: 'none' }}>{t.aviso_wh}</a></p>
+          </div>
           <SubHead text={t.estrategia_head} />
           <div style={T.wrap}>
             <table style={T.table}>
