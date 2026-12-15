@@ -21,22 +21,29 @@ export default function HeroBackground() {
 
   return (
     <>
-      {HERO_IMAGES.map((src, i) => i <= seen + 1 && (
-        <div
-          key={src}
+      {HERO_IMAGES.map((img, i) => i <= seen + 1 && (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          key={img.src}
+          src={img.src}
+          srcSet={img.srcSet}
+          sizes="100vw"
+          alt=""
           aria-hidden="true"
           style={{
             position: 'absolute',
             inset: 0,
-            backgroundImage: `linear-gradient(rgba(0,0,0,0.40), rgba(0,0,0,0.40)), url("${src}")`,
-            backgroundSize: 'cover',
-            backgroundPosition: 'center',
-            backgroundRepeat: 'no-repeat',
+            width: '100%',
+            height: '100%',
+            objectFit: 'cover',
+            objectPosition: img.position || 'center',
             opacity: i === index ? 1 : 0,
             transition: 'opacity 1.2s ease-in-out',
           }}
         />
       ))}
+      {/* Velo oscuro para que el texto blanco se lea */}
+      <div aria-hidden="true" style={{ position: 'absolute', inset: 0, backgroundColor: 'rgba(0,0,0,0.40)' }} />
     </>
   )
 }
