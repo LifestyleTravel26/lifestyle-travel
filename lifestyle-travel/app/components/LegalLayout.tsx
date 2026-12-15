@@ -11,7 +11,7 @@ export default function LegalLayout({ content }: { content: { es: LegalContent; 
   const t = content[locale]
   return (
     <main style={{ minHeight: '100vh', backgroundColor: '#f8f7f4', colorScheme: 'light', fontFamily: 'sans-serif' }}>
-      <div style={{ backgroundColor: '#1a1a2e', padding: '16px 24px', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+      <div style={{ backgroundColor: '#1a1a2e', paddingTop: '16px', paddingBottom: '16px', paddingLeft: 'calc(24px + var(--sal))', paddingRight: 'calc(24px + var(--sar))', marginLeft: 'calc(var(--sal) * -1)', marginRight: 'calc(var(--sar) * -1)', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
         <Link href="/" style={{ color: 'white', textDecoration: 'none', fontWeight: 'bold' }}>
           {t.back}
         </Link>

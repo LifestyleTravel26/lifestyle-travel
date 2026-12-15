@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { LanguageProvider } from "./context/LanguageContext";
@@ -23,6 +23,11 @@ export const metadata: Metadata = {
   manifest: "/manifest.json",
 };
 
+// Pantalla completa en iPhone (notch): el contenido respeta las zonas seguras con --sat/--sar/--sab/--sal
+export const viewport: Viewport = {
+  viewportFit: 'cover',
+}
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -31,7 +36,7 @@ export default function RootLayout({
   return (
     <html
       lang="es"
-      style={{ colorScheme: 'only light', backgroundColor: '#ffffff', color: '#171717' }}
+      style={{ colorScheme: 'only light', backgroundColor: '#f8f7f4', color: '#171717' }}
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <head>

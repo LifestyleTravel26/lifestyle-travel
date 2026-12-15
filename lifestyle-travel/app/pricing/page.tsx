@@ -173,7 +173,7 @@ export default function PricingPage() {
     <main style={{ minHeight: '100vh', backgroundColor: '#f8f7f4', fontFamily: 'Inter, system-ui, sans-serif' }}>
 
       {/* HERO */}
-      <div style={{ backgroundColor: '#1a1a2e', padding: '16px 24px', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+      <div style={{ backgroundColor: '#1a1a2e', paddingTop: '16px', paddingBottom: '16px', paddingLeft: 'calc(24px + var(--sal))', paddingRight: 'calc(24px + var(--sar))', marginLeft: 'calc(var(--sal) * -1)', marginRight: 'calc(var(--sar) * -1)', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
         <Link href="/" style={{ color: 'white', textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '8px' }}>
           <span style={{ fontSize: '20px' }}>←</span>
           <span style={{ fontWeight: 'bold', fontSize: '16px' }}>✈️ Lifestyle & Travel</span>

@@ -74,7 +74,7 @@ export default function CookieBanner() {
       right: 0,
       zIndex: 9999,
       backgroundColor: '#1a1a2e',
-      padding: '16px 20px',
+      paddingTop: '16px', paddingLeft: 'calc(20px + var(--sal))', paddingRight: 'calc(20px + var(--sar))', paddingBottom: 'calc(16px + var(--sab))',
       display: 'flex',
       flexDirection: 'column',
       gap: '12px',

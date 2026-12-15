@@ -50,30 +50,51 @@ const INITIAL_BOTTOM = 80
 const INITIAL_RIGHT = 20
 const DRAG_THRESHOLD = 5
 
+// Zonas seguras del teléfono (notch, barra inferior). En pantallas sin notch todo vale 0.
+function getInsets() {
+  const probe = document.createElement('div')
+  probe.style.cssText = 'position:fixed;top:0;left:0;visibility:hidden;pointer-events:none;padding:var(--sat) var(--sar) var(--sab) var(--sal)'
+  document.body.appendChild(probe)
+  const cs = getComputedStyle(probe)
+  const insets = {
+    t: parseFloat(cs.paddingTop) || 0,
+    r: parseFloat(cs.paddingRight) || 0,
+    b: parseFloat(cs.paddingBottom) || 0,
+    l: parseFloat(cs.paddingLeft) || 0,
+  }
+  document.body.removeChild(probe)
+  return insets
+}
+
 function getInitialPosition() {
+  const ins = getInsets()
   return {
-    x: window.innerWidth - INITIAL_RIGHT - BUTTON_SIZE,
-    y: window.innerHeight - INITIAL_BOTTOM - BUTTON_SIZE,
+    x: window.innerWidth - INITIAL_RIGHT - BUTTON_SIZE - ins.r,
+    y: window.innerHeight - INITIAL_BOTTOM - BUTTON_SIZE - ins.b,
   }
 }
 
 function clampButtonPosition(pos: { x: number; y: number }) {
+  const ins = getInsets()
   return {
-    x: Math.max(0, Math.min(window.innerWidth - BUTTON_SIZE, pos.x)),
-    y: Math.max(0, Math.min(window.innerHeight - BUTTON_SIZE, pos.y)),
+    x: Math.max(ins.l, Math.min(window.innerWidth - BUTTON_SIZE - ins.r, pos.x)),
+    y: Math.max(ins.t, Math.min(window.innerHeight - BUTTON_SIZE - ins.b, pos.y)),
   }
 }
 
 function getChatPosition(buttonPos: { x: number; y: number }) {
+  const ins = getInsets()
+  // En pantallas bajas (móvil en horizontal) la ventana se encoge para que quepa entera
+  const chatH = Math.min(CHAT_HEIGHT, window.innerHeight - 16 - ins.t - ins.b)
   let chatX = buttonPos.x + BUTTON_SIZE - CHAT_WIDTH
-  let chatY = buttonPos.y - CHAT_HEIGHT - GAP
+  let chatY = buttonPos.y - chatH - GAP
 
-  if (chatY < 8) {
+  if (chatY < 8 + ins.t) {
     chatY = buttonPos.y + BUTTON_SIZE + GAP
   }
 
-  chatX = Math.max(8, Math.min(window.innerWidth - CHAT_WIDTH - 8, chatX))
-  chatY = Math.max(8, Math.min(window.innerHeight - CHAT_HEIGHT - 8, chatY))
+  chatX = Math.max(8 + ins.l, Math.min(window.innerWidth - CHAT_WIDTH - 8 - ins.r, chatX))
+  chatY = Math.max(8 + ins.t, Math.min(window.innerHeight - chatH - 8 - ins.b, chatY))
 
   return { x: chatX, y: chatY }
 }
@@ -331,8 +352,8 @@ export default function AIChat() {
           left: `${chatPosition.x}px`,
           top: `${chatPosition.y}px`,
           width: `${CHAT_WIDTH}px`,
-          maxWidth: 'calc(100vw - 40px)',
-          height: `${CHAT_HEIGHT}px`,
+          maxWidth: 'calc(100vw - 40px - var(--sal) - var(--sar))',
+          height: `min(${CHAT_HEIGHT}px, calc(100vh - 16px - var(--sat) - var(--sab)))`,
           backgroundColor: 'white',
           borderRadius: '16px',
           boxShadow: '0 8px 32px rgba(0,0,0,0.15)',

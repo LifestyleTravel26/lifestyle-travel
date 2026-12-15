@@ -155,9 +155,9 @@ export default function InstallPrompt() {
       aria-label={t.title}
       style={{
         position: 'fixed',
-        left: '16px',
-        right: '88px', // deja libre el botón del chat
-        bottom: '16px',
+        left: 'calc(16px + var(--sal))',
+        right: 'calc(88px + var(--sar))', // deja libre el botón del chat
+        bottom: 'calc(16px + var(--sab))',
         maxWidth: '380px',
         zIndex: 9000,
         backgroundColor: '#ffffff',

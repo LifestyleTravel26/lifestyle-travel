@@ -108,7 +108,7 @@ export default function Home() {
 
   return (
     <main style={{ minHeight: '100vh', backgroundColor: '#f8f7f4', fontFamily: 'sans-serif' }}>
-      <div style={{ position: 'relative', height: '64vh', minHeight: 'min(400px, 100svh)', backgroundColor: '#1a1a2e', display: 'flex', flexDirection: 'column' }}>
+      <div style={{ position: 'relative', height: '64vh', minHeight: 'min(400px, 100svh)', marginLeft: 'calc(var(--sal) * -1)', marginRight: 'calc(var(--sar) * -1)', paddingLeft: 'var(--sal)', paddingRight: 'var(--sar)', backgroundColor: '#1a1a2e', display: 'flex', flexDirection: 'column' }}>
         <HeroBackground />
         <div style={{ position: 'relative', zIndex: 20, padding: '16px 24px', display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>

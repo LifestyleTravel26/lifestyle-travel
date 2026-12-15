@@ -15,7 +15,7 @@ export function AuthLayout({ title, subtitle, children }: AuthLayoutProps) {
     <main style={{ minHeight: '100vh', backgroundColor: '#f8f7f4', colorScheme: 'light', fontFamily: 'sans-serif' }}>
 
       {/* TOP NAV */}
-      <div style={{ position: 'absolute', top: 0, left: 0, right: 0, zIndex: 10, padding: '16px 24px', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+      <div style={{ position: 'absolute', top: 'var(--sat)', left: 0, right: 0, zIndex: 10, paddingTop: '16px', paddingBottom: '16px', paddingLeft: 'calc(24px + var(--sal))', paddingRight: 'calc(24px + var(--sar))', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
         <Link href="/" style={{ color: 'white', textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '8px', fontWeight: 'bold' }}>
           ← ✈️ <span style={{ color: 'white' }}>Lifestyle & Travel</span>
         </Link>
@@ -23,7 +23,7 @@ export function AuthLayout({ title, subtitle, children }: AuthLayoutProps) {
       </div>
 
       {/* HERO */}
-      <div style={{ position: 'relative', height: '55vh', backgroundImage: 'linear-gradient(rgba(0,0,0,0.30), rgba(0,0,0,0.30)), url("https://images.unsplash.com/photo-1663427929917-333d88949f7a?q=80&w=1332&auto=format&fit=crop")', backgroundSize: 'cover', backgroundPosition: 'center', backgroundRepeat: 'no-repeat', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', textAlign: 'center', padding: '0 24px' }}>
+      <div style={{ position: 'relative', height: '55vh', minHeight: '340px', marginLeft: 'calc(var(--sal) * -1)', marginRight: 'calc(var(--sar) * -1)', paddingLeft: 'var(--sal)', paddingRight: 'var(--sar)', backgroundImage: 'linear-gradient(rgba(0,0,0,0.30), rgba(0,0,0,0.30)), url("https://images.unsplash.com/photo-1663427929917-333d88949f7a?q=80&w=1332&auto=format&fit=crop")', backgroundSize: 'cover', backgroundPosition: 'center', backgroundRepeat: 'no-repeat', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', textAlign: 'center', padding: '0 24px' }}>
         <img
           src="/logo.png"
           alt="Lifestyle & Travel"

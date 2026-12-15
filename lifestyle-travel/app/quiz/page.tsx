@@ -353,7 +353,7 @@ export default function VisaQuiz() {
   if (done && recommendation) {
     return (
       <main style={{ minHeight: '100vh', backgroundColor: '#f8f7f4', fontFamily: 'Inter, system-ui, sans-serif' }}>
-        <div style={{ padding: '16px 24px', backgroundColor: '#1a1a2e', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+        <div style={{ paddingTop: '16px', paddingBottom: '16px', paddingLeft: 'calc(24px + var(--sal))', paddingRight: 'calc(24px + var(--sar))', marginLeft: 'calc(var(--sal) * -1)', marginRight: 'calc(var(--sar) * -1)', backgroundColor: '#1a1a2e', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
           <Link href="/" style={{ color: 'white', textDecoration: 'none', fontSize: '20px' }}>←</Link>
           <span style={{ color: 'white', fontWeight: 'bold', fontSize: '16px' }}>{t.nav_brand}</span>
         </div>
@@ -409,7 +409,7 @@ export default function VisaQuiz() {
 
   return (
     <main style={{ minHeight: '100vh', backgroundColor: '#f8f7f4', fontFamily: 'Inter, system-ui, sans-serif' }}>
-      <div style={{ padding: '16px 24px', backgroundColor: '#1a1a2e', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+      <div style={{ paddingTop: '16px', paddingBottom: '16px', paddingLeft: 'calc(24px + var(--sal))', paddingRight: 'calc(24px + var(--sar))', marginLeft: 'calc(var(--sal) * -1)', marginRight: 'calc(var(--sar) * -1)', backgroundColor: '#1a1a2e', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
         <Link href="/" style={{ color: 'white', textDecoration: 'none', fontSize: '20px' }}>←</Link>
         <span style={{ color: 'white', fontWeight: 'bold', fontSize: '16px' }}>{t.nav_brand}</span>
       </div>

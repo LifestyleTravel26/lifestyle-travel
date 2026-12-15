@@ -176,7 +176,7 @@ export default function AccountPage() {
   return (
     <main style={{ minHeight: '100vh', backgroundColor: BG, colorScheme: 'light', fontFamily: 'sans-serif' }}>
       {/* HERO */}
-      <div style={{ position: 'relative', height: '340px', backgroundImage: 'linear-gradient(rgba(10,10,25,0.50), rgba(10,10,25,0.62)), url("/account-hero.jpg")', backgroundSize: 'cover', backgroundPosition: 'center 40%' }}>
+      <div style={{ position: 'relative', height: '340px', marginLeft: 'calc(var(--sal) * -1)', marginRight: 'calc(var(--sar) * -1)', paddingLeft: 'var(--sal)', paddingRight: 'var(--sar)', backgroundImage: 'linear-gradient(rgba(10,10,25,0.50), rgba(10,10,25,0.62)), url("/account-hero.jpg")', backgroundSize: 'cover', backgroundPosition: 'center 40%' }}>
         <div style={{ padding: '16px 24px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', position: 'relative', zIndex: 2 }}>
           <Link href="/" style={{ color: 'white', textDecoration: 'none', fontWeight: 'bold' }}>{t.back}</Link>
           <HeaderMenu />
