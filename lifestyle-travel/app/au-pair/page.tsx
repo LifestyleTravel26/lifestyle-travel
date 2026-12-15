@@ -120,7 +120,7 @@ const translations = {
     ],
     gastos_rows: [
       ['Seguro médico internacional', '€100 – €300/año', '✅ Sí'],
-      ['Tasa de aplicación de visa', '$100 – $450 USD (Australia ~A$670; visas de estudiante europeas ~€80)', '✅ Sí'],
+      ['Tasa de aplicación de visa', '$100 – $450 USD (Australia ~A$840; visas de estudiante europeas ~€80)', '✅ Sí'],
       ['Curso de idiomas (España/Suiza/Austria)', '$1,500 – $3,500 USD/año (en España lo paga la au pair)', '✅ Si aplica'],
       ['Traducciones y apostillas', '€50 – €150', '✅ Sí'],
       ['Agencia (según país)', 'Suiza: gratis o hasta ~$300 · Austria: hasta ~$200 · Países Bajos: no pueden cobrarte · Bélgica: mínima · España: €250 – €400 · Australia: ~$500 – $1,000', '✅ Según país'],
@@ -290,7 +290,7 @@ const translations = {
     ],
     gastos_rows: [
       ['Seguro saúde internacional', '€100 – €300/ano', '✅ Sim'],
-      ['Taxa do visto', '$100 – $450 USD (Austrália ~A$670; vistos de estudante europeus ~€80)', '✅ Sim'],
+      ['Taxa do visto', '$100 – $450 USD (Austrália ~A$840; vistos de estudante europeus ~€80)', '✅ Sim'],
       ['Curso de idioma (Espanha/Suíça/Áustria)', '$1,500 – $3,500 USD/ano (na Espanha quem paga é a au pair)', '✅ Se aplicável'],
       ['Traduções e apostilas', '€50 – €150', '✅ Sim'],
       ['Agência (conforme o país)', 'Suíça: grátis ou até ~$300 · Áustria: até ~$200 · Países Baixos: não podem cobrar de você · Bélgica: mínima · Espanha: €250 – €400 · Austrália: ~$500 – $1,000', '✅ Conforme o país'],
@@ -460,7 +460,7 @@ const translations = {
     ],
     gastos_rows: [
       ['International health insurance', '€100 – €300/year', '✅ Yes'],
-      ['Visa application fee', '$100 – $450 USD (Australia ~A$670; European student visas ~€80)', '✅ Yes'],
+      ['Visa application fee', '$100 – $450 USD (Australia ~A$840; European student visas ~€80)', '✅ Yes'],
       ['Language course (Spain/Switzerland/Austria)', '$1,500 – $3,500 USD/year (in Spain the au pair pays)', '✅ If applicable'],
       ['Translations and apostilles', '€50 – €150', '✅ Yes'],
       ['Agency (depends on country)', 'Switzerland: free or up to ~$300 · Austria: up to ~$200 · Netherlands: they cannot charge you · Belgium: minimal · Spain: €250 – €400 · Australia: ~$500 – $1,000', '✅ Depends on country'],
