@@ -110,7 +110,7 @@ export default function Home() {
     <main style={{ minHeight: '100vh', backgroundColor: '#f8f7f4', fontFamily: 'sans-serif' }}>
       <div style={{ position: 'relative', height: '64vh', minHeight: 'min(400px, 100svh)', backgroundColor: '#1a1a2e', display: 'flex', flexDirection: 'column' }}>
         <HeroBackground />
-        <div style={{ position: 'relative', zIndex: 1, padding: '16px 24px', display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between' }}>
+        <div style={{ position: 'relative', zIndex: 20, padding: '16px 24px', display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
             <span>✈️</span>
             <span style={{ color: 'white', fontWeight: 'bold', fontSize: '18px' }}>Lifestyle & Travel</span>
