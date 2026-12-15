@@ -113,10 +113,10 @@ const translations = {
     th_sector: 'Sector', th_puesto: 'Puesto Típico', th_salario_h: 'Salario/hora EUR', th_canal_emp: 'Canal principal',
     empleos_hack: 'Imprime 50 copias de tu CV. Ve a pubs entre 3pm y 5pm. Pide hablar con el Floor Manager. Di exactamente: \'I am looking for Floor Staff, I have immediate availability and my PPSN is ready.\' Este método consigue trabajo en 1-2 semanas vs 6-8 semanas aplicando solo online.',
     sec_salarios_title: 'Matriz de Salarios Comunes',
-    salarios_intro: 'Estimación de ingresos reales para estudiantes con Stamp 2 trabajando 20 horas semanales. En vacaciones puedes duplicar estas cifras trabajando 40 horas. Todos los valores ya descontados de impuestos aproximados.',
+    salarios_intro: 'Estimación de ingresos reales para estudiantes con Stamp 2 trabajando 20 horas semanales. En vacaciones puedes duplicar estas cifras trabajando 40 horas. Valores brutos, antes de impuestos. Salario mínimo legal: €14.15/hora en 2026 y €14.94/hora desde el 1 de enero de 2027.',
     th_puesto_sal: 'Puesto', th_horas: 'Horas/semana', th_mensual: 'Mensual EUR',
-    salarios_blue: '💡 En vacaciones oficiales (verano, Navidad, Semana Santa) puedes trabajar 40h/semana. Eso duplica estos ingresos. Un estudiante en hospitality puede ganar €1,800 - €2,400/mes en períodos de vacaciones.',
-    salarios_hack: 'Con 20h/semana en hospitality ganas €960-€1,120/mes. Si consigues el Stamp 1G post-graduación y trabajas 40h, puedes ganar €1,900-€2,240/mes. La diferencia entre hacer el plan bien o mal puede ser €1,000+ al mes.',
+    salarios_blue: '💡 En vacaciones oficiales (verano, Navidad, Semana Santa) puedes trabajar 40h/semana. Eso duplica estos ingresos. Un estudiante en hospitality puede ganar €2,260 - €2,400/mes (brutos) en períodos de vacaciones.',
+    salarios_hack: 'Con 20h/semana en hospitality ganas unos €1,130-€1,200/mes brutos. Si consigues el Stamp 1G post-graduación y trabajas 40h, puedes ganar €2,260-€2,400/mes brutos. La diferencia entre hacer el plan bien o mal puede ser €1,000+ al mes.',
     sec_timeline_title: 'Timeline de Ejecución',
     timeline_intro: 'Este es el mapa de ruta mes a mes. Sigue este orden exacto — cada paso desbloquea el siguiente. Saltarte uno puede costarte semanas de espera o el 40% de tu salario en Emergency Tax.',
     th_fase: 'Fase', th_que_hacer: 'Qué hacer', th_tiempo: 'Tiempo',
@@ -170,7 +170,7 @@ const translations = {
       ['Registro de inmigración (IRP)', '€300 (≈ $330)'],
       ['Renta habitación compartida', '€480 - €720/mes'],
       ['Empleos más comunes', 'Hospitality, Cleaning, Security, Care'],
-      ['Salario promedio entrada', '€13.50 - €16 por hora'],
+      ['Salario promedio entrada', '€14.15 - €16 por hora'],
       ['Tiempo hasta primer trabajo', '1-4 semanas'],
       ['Tiempo hasta primer cobro', '3-6 semanas desde llegada'],
       ['Idioma oficial', 'Inglés'],
@@ -295,10 +295,10 @@ const translations = {
     th_sector: 'Setor', th_puesto: 'Cargo Típico', th_salario_h: 'Salário/hora EUR', th_canal_emp: 'Canal principal',
     empleos_hack: 'Imprima 50 cópias do seu CV. Vá a pubs entre 15h e 17h. Peça para falar com o Floor Manager. Diga exatamente: \'I am looking for Floor Staff, I have immediate availability and my PPSN is ready.\' Este método consegue trabalho em 1-2 semanas vs 6-8 semanas aplicando só online.',
     sec_salarios_title: 'Matriz de Salários Comuns',
-    salarios_intro: 'Estimativa de renda real para estudantes com Stamp 2 trabalhando 20 horas semanais. Nas férias você pode dobrar esses valores trabalhando 40 horas. Todos os valores já descontados de impostos aproximados.',
+    salarios_intro: 'Estimativa de renda real para estudantes com Stamp 2 trabalhando 20 horas semanais. Nas férias você pode dobrar esses valores trabalhando 40 horas. Valores brutos, antes de impostos. Salário mínimo legal: €14,15/hora em 2026 e €14,94/hora a partir de 1º de janeiro de 2027.',
     th_puesto_sal: 'Cargo', th_horas: 'Horas/semana', th_mensual: 'Mensal EUR',
-    salarios_blue: '💡 Nas férias oficiais (verão, Natal, Páscoa) você pode trabalhar 40h/semana. Isso dobra esses rendimentos. Um estudante em hospitalidade pode ganhar €1.800 - €2.400/mês em períodos de férias.',
-    salarios_hack: 'Com 20h/semana em hospitalidade você ganha €960-€1.120/mês. Se conseguir o Stamp 1G pós-graduação e trabalhar 40h, pode ganhar €1.900-€2.240/mês. A diferença entre fazer o plano bem ou mal pode ser €1.000+ ao mês.',
+    salarios_blue: '💡 Nas férias oficiais (verão, Natal, Páscoa) você pode trabalhar 40h/semana. Isso dobra esses rendimentos. Um estudante em hospitalidade pode ganhar €2.260 - €2.400/mês (brutos) em períodos de férias.',
+    salarios_hack: 'Com 20h/semana em hospitalidade você ganha cerca de €1.130-€1.200/mês brutos. Se conseguir o Stamp 1G pós-graduação e trabalhar 40h, pode ganhar €2.260-€2.400/mês brutos. A diferença entre fazer o plano bem ou mal pode ser €1.000+ ao mês.',
     sec_timeline_title: 'Cronograma de Execução',
     timeline_intro: 'Este é o mapa de rota mês a mês. Siga esta ordem exata — cada passo desbloqueia o próximo. Pular um pode custar semanas de espera ou 40% do seu salário em Emergency Tax.',
     th_fase: 'Fase', th_que_hacer: 'O que fazer', th_tiempo: 'Tempo',
@@ -352,7 +352,7 @@ const translations = {
       ['Registro de imigração (IRP)', '€300 (≈ $330)'],
       ['Aluguel quarto compartilhado', '€480 - €720/mês'],
       ['Empregos mais comuns', 'Hospitalidade, Limpeza, Segurança, Cuidados'],
-      ['Salário médio de entrada', '€13.50 - €16 por hora'],
+      ['Salário médio de entrada', '€14.15 - €16 por hora'],
       ['Tempo até primeiro emprego', '1-4 semanas'],
       ['Tempo até primeiro pagamento', '3-6 semanas desde chegada'],
       ['Idioma oficial', 'Inglês'],
@@ -477,10 +477,10 @@ const translations = {
     th_sector: 'Sector', th_puesto: 'Typical Role', th_salario_h: 'Hourly Wage EUR', th_canal_emp: 'Main Channel',
     empleos_hack: 'Print 50 copies of your CV. Go to pubs between 3pm and 5pm. Ask to speak with the Floor Manager. Say exactly: \'I am looking for Floor Staff, I have immediate availability and my PPSN is ready.\' This method gets a job in 1-2 weeks vs 6-8 weeks applying only online.',
     sec_salarios_title: 'Common Salaries Matrix',
-    salarios_intro: 'Real income estimates for Stamp 2 students working 20 hours per week. During holidays you can double these figures working 40 hours. All values already have approximate taxes deducted.',
+    salarios_intro: 'Real income estimates for Stamp 2 students working 20 hours per week. During holidays you can double these figures working 40 hours. Gross values, before tax. Legal minimum wage: €14.15/hour in 2026 and €14.94/hour from 1 January 2027.',
     th_puesto_sal: 'Role', th_horas: 'Hours/week', th_mensual: 'Monthly EUR',
-    salarios_blue: '💡 During official holidays (summer, Christmas, Easter) you can work 40h/week. That doubles this income. A hospitality student can earn €1,800 - €2,400/month during holiday periods.',
-    salarios_hack: 'With 20h/week in hospitality you earn €960-€1,120/month. If you get the post-graduation Stamp 1G and work 40h, you can earn €1,900-€2,240/month. The difference between doing the plan well or poorly can be €1,000+ per month.',
+    salarios_blue: '💡 During official holidays (summer, Christmas, Easter) you can work 40h/week. That doubles this income. A hospitality student can earn €2,260 - €2,400/month (gross) during holiday periods.',
+    salarios_hack: 'With 20h/week in hospitality you earn about €1,130-€1,200/month gross. If you get the post-graduation Stamp 1G and work 40h, you can earn €2,260-€2,400/month gross. The difference between doing the plan well or poorly can be €1,000+ per month.',
     sec_timeline_title: 'Execution Timeline',
     timeline_intro: 'This is the month-by-month roadmap. Follow this exact order — each step unlocks the next. Skipping one can cost you weeks of waiting or 40% of your salary in Emergency Tax.',
     th_fase: 'Phase', th_que_hacer: 'What to do', th_tiempo: 'Time',
@@ -534,7 +534,7 @@ const translations = {
       ['Immigration registration (IRP)', '€300 (≈ $330)'],
       ['Shared room rent', '€480 - €720/month'],
       ['Most common jobs', 'Hospitality, Cleaning, Security, Care'],
-      ['Average entry salary', '€13.50 - €16 per hour'],
+      ['Average entry salary', '€14.15 - €16 per hour'],
       ['Time to first job', '1-4 weeks'],
       ['Time to first payment', '3-6 weeks from arrival'],
       ['Official language', 'English'],
@@ -1015,11 +1015,11 @@ export default function Irlanda() {
               <thead><tr>{[t.th_sector, t.th_puesto, t.th_salario_h, t.th_usd, t.th_canal_emp].map((h, i) => <th key={i} style={T.th}>{h}</th>)}</tr></thead>
               <tbody>
                 {trRows([
-                  ['Hospitality', 'Waiter / Floor Staff / Kitchen Porter', '€13.50 - €15', '$14.85 - $16.5', 'CV en mano en pubs 3-5pm'],
-                  ['Cleaning / Housekeeping', 'Cleaner / Housekeeper', '€13.50 - €14', '$14.85 - $15.4', 'Indeed, agencias, grupos WhatsApp'],
-                  ['Security', 'Static Guard / Event Security', '€13 - €16', '$14.3 - $17.6', 'Requiere PSA License (4 días, ~€400)'],
-                  ['Retail', 'Shop Assistant / Cashier', '€13.50 - €14', '$14.85 - $15.4', 'Indeed, tiendas directas'],
-                  ['Care Sector', 'Care Assistant', '€14 - €17', '$15.4 - $18.7', 'Agencias: CPL, Staffline Ireland'],
+                  ['Hospitality', 'Waiter / Floor Staff / Kitchen Porter', '€14.15 - €15', '$15.57 - $16.5', 'CV en mano en pubs 3-5pm'],
+                  ['Cleaning / Housekeeping', 'Cleaner / Housekeeper', '€14.15 - €14.80', '$15.57 - $16.28', 'Indeed, agencias, grupos WhatsApp'],
+                  ['Security', 'Static Guard / Event Security', '€14.15 - €16', '$15.57 - $17.6', 'Requiere PSA License (4 días, ~€400)'],
+                  ['Retail', 'Shop Assistant / Cashier', '€14.15 - €15', '$15.57 - $16.5', 'Indeed, tiendas directas'],
+                  ['Care Sector', 'Care Assistant', '€14.15 - €17', '$15.57 - $18.7', 'Agencias: CPL, Staffline Ireland'],
                 ], locale).map((r, i) => (
                   <tr key={i}>
                     <td style={{ ...T.td(i), ...T.bold }}>{r[0]}</td>
@@ -1043,11 +1043,11 @@ export default function Irlanda() {
               <thead><tr>{[t.th_puesto_sal, t.th_salario_h, t.th_usd, t.th_horas, t.th_mensual, t.th_usd].map((h, i) => <th key={i} style={T.th}>{h}</th>)}</tr></thead>
               <tbody>
                 {trRows([
-                  ['Waiter / Floor Staff', '€13.50 - €15', '$14.85 - $16.5', '20h', '€1,080 - €1,200', '$1,188 - $1,320'],
-                  ['Cleaner / Housekeeping', '€13.50 - €14', '$14.85 - $15.4', '20h', '€1,080 - €1,120', '$1,188 - $1,232'],
-                  ['Security Guard', '€13 - €16', '$14.3 - $17.6', '20h', '€1,040 - €1,280', '$1,144 - $1,408'],
-                  ['Shop Assistant', '€13.50 - €14', '$14.85 - $15.4', '20h', '€1,080 - €1,120', '$1,188 - $1,232'],
-                  ['Care Assistant', '€14 - €17', '$15.4 - $18.7', '20h', '€1,120 - €1,360', '$1,232 - $1,496'],
+                  ['Waiter / Floor Staff', '€14.15 - €15', '$15.57 - $16.5', '20h', '€1,132 - €1,200', '$1,245 - $1,320'],
+                  ['Cleaner / Housekeeping', '€14.15 - €14.80', '$15.57 - $16.28', '20h', '€1,132 - €1,184', '$1,245 - $1,302'],
+                  ['Security Guard', '€14.15 - €16', '$15.57 - $17.6', '20h', '€1,132 - €1,280', '$1,245 - $1,408'],
+                  ['Shop Assistant', '€14.15 - €15', '$15.57 - $16.5', '20h', '€1,132 - €1,200', '$1,245 - $1,320'],
+                  ['Care Assistant', '€14.15 - €17', '$15.57 - $18.7', '20h', '€1,132 - €1,360', '$1,245 - $1,496'],
                 ], locale).map((r, i) => (
                   <tr key={i}>
                     <td style={{ ...T.td(i), ...T.bold }}>{r[0]}</td>
