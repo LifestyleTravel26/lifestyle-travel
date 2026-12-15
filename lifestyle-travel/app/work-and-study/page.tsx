@@ -133,7 +133,7 @@ export default function WorkAndStudy() {
       {/* HERO */}
       <div style={{
         position: 'relative',
-        height: '55vh',
+        height: '55vh', minHeight: '340px',
         backgroundImage: 'linear-gradient(rgba(0,0,0,0.20), rgba(0,0,0,0.20)), url("https://images.unsplash.com/photo-1607114751909-976171f71616?q=80&w=1200&auto=format&fit=crop")',
         backgroundSize: 'cover',
         backgroundPosition: 'center',
